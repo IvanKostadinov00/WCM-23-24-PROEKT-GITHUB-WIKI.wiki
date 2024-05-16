@@ -2,4 +2,4 @@
 # Курсов проект по Управление на съдържанието в уеб
 ## Иван Костадинов 
 ### ИСТ-Магистър
-![](https://images.app.goo.gl/P4RHY8FvehtAqktA6)
+![](https://upload.wikimedia.org/wikipedia/commons/8/8c/South-West_University_Neofit_Rilski_-_Blagoevgrad_-_August_2012_-_Front.jpg)
