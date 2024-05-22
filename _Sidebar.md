@@ -7,3 +7,4 @@
 * [0.7 Команда netstat](https://github.com/IvanKostadinov00/WCM-23-24-PROEKT-GITHUB-WIKI/wiki/%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0-netstat)
 * [0.8 Команда ps](https://github.com/IvanKostadinov00/WCM-23-24-PROEKT-GITHUB-WIKI/wiki/%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0-ps)
 * [0.9 Команда pwd](https://github.com/IvanKostadinov00/WCM-23-24-PROEKT-GITHUB-WIKI/wiki/%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0-pwd)
+* [0.10 Команда rm](https://github.com/IvanKostadinov00/WCM-23-24-PROEKT-GITHUB-WIKI/wiki/%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0-rm)
