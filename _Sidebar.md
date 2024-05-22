@@ -10,3 +10,4 @@
 * [0.10 Команда rm](https://github.com/IvanKostadinov00/WCM-23-24-PROEKT-GITHUB-WIKI/wiki/%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0-rm)
  * [0.11 Команда top](https://github.com/IvanKostadinov00/WCM-23-24-PROEKT-GITHUB-WIKI/wiki/%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0-top)
 * [0.12  Командата ls](https://github.com/IvanKostadinov00/WCM-23-24-PROEKT-GITHUB-WIKI/wiki/%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0%D1%82%D0%B0-ls)
+* [0.13 Заключение и използвана литература](https://github.com/IvanKostadinov00/WCM-23-24-PROEKT-GITHUB-WIKI/wiki/%D0%97%D0%B0%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%B8%D0%B7%D0%BF%D0%BE%D0%BB%D0%B7%D0%B2%D0%B0%D0%BD%D0%B0-%D0%BB%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0)
