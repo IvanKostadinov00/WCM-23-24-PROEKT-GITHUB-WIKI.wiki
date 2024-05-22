@@ -16,6 +16,7 @@ chmod 755 example.txt
 chmod u+x script.sh
 * u означава "потребител" (owner).
 * +x означава "добавяне на право за изпълнение".
+
 Премахване на права:
 За да премахнете правото на писане (write) за групата на файл document.txt:
 chmod g-w document.txt
