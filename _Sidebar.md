@@ -4,3 +4,4 @@
 * [04. Команда chown](https://github.com/IvanKostadinov00/WCM-23-24-PROEKT-GITHUB-WIKI/wiki/%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0-chown)
 * [0.5 Команда grep](https://github.com/IvanKostadinov00/WCM-23-24-PROEKT-GITHUB-WIKI/wiki/%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0-grep)
 * [0.6 Команда mkdir](https://github.com/IvanKostadinov00/WCM-23-24-PROEKT-GITHUB-WIKI/wiki/%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0-mkdir)
+* [0.7 Команда netstat](https://github.com/IvanKostadinov00/WCM-23-24-PROEKT-GITHUB-WIKI/wiki/%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0-netstat)
